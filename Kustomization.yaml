@@ -1,0 +1,4 @@
+# nginx-app/kustomization.yaml
+resources:
+  - nginx-deployment.yaml
+  - nginx-service.yaml
